@@ -85,16 +85,16 @@ function renderView(view) {
     const pageGrid = document.getElementById("page-grid");
     pageGrid.innerHTML = "";
 
-    if (view === "all" || view === "myntra") {
-        renderSection("MYNTRA Products", myntraLooks);
-    }
-
     if (view === "all" || view === "meesho") {
         renderSection("MEESHO Products", meeshoLooks);
     }
 
     if (view === "all" || view === "flipkart") {
         renderSection("FLIPKART Products", flipkartLooks);
+    }
+
+    if (view === "all" || view === "myntra") {
+        renderSection("MYNTRA Products", myntraLooks);
     }
 }
 

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Need outfit inspiration for office days, casual outings, vacations or winter? Explore versatile outfit ideas with pieces from TRENDSETTER.">
+  <meta name="keywords" content="everyday outfit ideas for women, affordable outfits India, office outfit ideas, casual outfit ideas, vacation outfits, winter outfit ideas">
+  <meta name="author" content="TRENDSETTER">
+  <meta name="theme-color" content="#eadcf0">
+  <title>Girlies, Let's Talk Outfits! | TRENDSETTER</title>
+  <style>
+    :root {
+      --ink: #302638;
+      --muted: #716779;
+      --lavender: #eadcf0;
+      --lavender-deep: #d9c2e3;
+      --pink: #f4e4eb;
+      --paper: #fffdfd;
+      --line: #eadfea;
+      --accent: #78558a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #fbf8fc;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .site-header {
+      padding: 18px 5vw;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      background: rgba(255,253,253,.92);
+      border-bottom: 1px solid var(--line);
+      font-family: Arial, sans-serif;
+    }
+    .brand {
+      font-size: 1.08rem;
+      letter-spacing: .19em;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .tagline { color: var(--muted); font-size: .78rem; letter-spacing: .04em; }
+    .header-link {
+      font: 600 .85rem Arial, sans-serif;
+      text-decoration: none;
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 3px;
+    }
+    main { width: min(1060px, 90%); margin: 0 auto; }
+    .hero {
+      margin: 38px 0 30px;
+      padding: clamp(30px, 6vw, 68px);
+      border-radius: 26px;
+      text-align: center;
+      background: linear-gradient(135deg, #f4e8f3, #e7d6ee 58%, #f8e9ed);
+    }
+    .eyebrow {
+      font: 700 .72rem Arial, sans-serif;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 {
+      max-width: 760px;
+      margin: 14px auto 12px;
+      font-size: clamp(2.25rem, 6vw, 4.4rem);
+      line-height: 1.08;
+      font-weight: 500;
+    }
+    .hero-image {
+      display: block;
+      width: min(100%, 900px);
+      aspect-ratio: 3 / 2;
+      margin: 26px auto 22px;
+      border: 7px solid rgba(255, 255, 255, .82);
+      border-radius: 22px;
+      object-fit: cover;
+      box-shadow: 0 16px 38px rgba(66, 43, 75, .16);
+    }
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto;
+      color: #5f5366;
+      font-size: 1.08rem;
+    }
+    .intro {
+      max-width: 790px;
+      margin: 0 auto 44px;
+      padding: 0 8px;
+      font-size: 1.06rem;
+    }
+    .intro p { margin: 0 0 14px; }
+    .section-heading {
+      margin: 0 0 22px;
+      text-align: center;
+    }
+    .section-heading h2 {
+      margin: 5px 0;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 500;
+    }
+    .section-heading p { margin: 0; color: var(--muted); }
+    .looks {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: 54px;
+    }
+    .look-card {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--paper);
+      box-shadow: 0 8px 28px rgba(66, 43, 75, .055);
+    }
+    .look-image {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: contain;
+      background: linear-gradient(135deg, #eee3f1, #f7edf1);
+    }
+    .look-content { padding: 22px 24px 24px; }
+    .look-number {
+      font: 700 .7rem Arial, sans-serif;
+      letter-spacing: .16em;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+    .look-content h3 {
+      margin: 6px 0 8px;
+      font-size: 1.55rem;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+    .look-content p { margin: 0 0 16px; color: #5e5662; }
+    .product-link {
+      display: inline-block;
+      margin-top: 16px;
+      color: var(--accent);
+      font: 700 .88rem Arial, sans-serif;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    .closing {
+      margin: 0 0 34px;
+      padding: clamp(28px, 5vw, 52px);
+      border-radius: 24px;
+      text-align: center;
+      background: linear-gradient(135deg, #eadcf0, #f5e7ed);
+    }
+    .closing h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 500;
+    }
+    .closing p { max-width: 610px; margin: 0 auto 22px; color: #5f5366; }
+    .cta {
+      display: inline-block;
+      padding: 13px 23px;
+      border-radius: 999px;
+      background: #654777;
+      color: white;
+      text-decoration: none;
+      font: 700 .9rem Arial, sans-serif;
+      transition: transform .2s, background .2s;
+    }
+    .cta:hover { background: #50345f; transform: translateY(-2px); }
+    .disclosure {
+      max-width: 780px;
+      margin: 0 auto 38px;
+      color: #817889;
+      font: .76rem/1.6 Arial, sans-serif;
+      text-align: center;
+    }
+    footer {
+      padding: 23px 5vw;
+      text-align: center;
+      background: #fff;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font: .8rem Arial, sans-serif;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    @media (max-width: 700px) {
+      .site-header { padding: 15px 5%; }
+      .tagline { display: none; }
+      main { width: min(100% - 28px, 560px); }
+      .hero { margin-top: 20px; border-radius: 19px; }
+      .intro { margin-bottom: 34px; font-size: 1rem; }
+      .looks { grid-template-columns: 1fr; gap: 18px; }
+      .look-content { padding: 19px 20px 21px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="https://shopwithstylist.netlify.app/">TRENDSETTER</a>
+    <span class="tagline">Your little dose of outfit inspiration</span>
+    <a class="header-link" href="https://shopwithstylist.netlify.app/">Visit the shop</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Hey Girlies! · Style Diary</div>
+      <h1>Girlies, Let's Talk Outfits!</h1>
+      <img class="hero-image" src="cover_image.png" alt="A collection of six outfit ideas, from casual denim and a floral dress to polished workwear and layered winter style" fetchpriority="high">
+      <p>A little inspiration for office days, casual plans, holidays and everything in between.</p>
+    </section>
+
+    <section class="intro" aria-label="Introduction">
+      <p>Getting dressed can be one of the fun little ways to set the mood for your day. Some days call for a polished look, while others are all about comfort, colour and keeping things easy. The best outfit is one that feels right for you and the plans you have.</p>
+      <p>For an important office meeting, a smart shirt with well-fitted trousers can look professional without feeling overdone. On a regular workday, you might prefer a relaxed shirt, comfortable pants or a simple kurta. Heading on vacation? Breezy dresses, shorts and easy tops are lovely choices for sunny days. And for casual outings, your favourite jeans paired with a cute top can never really go wrong.</p>
+      <p>Each outfit combination is thoughtfully curated over time and chosen one by one, with Indian style and everyday plans in mind. So, whether you're dressing for work, a weekend plan or a little getaway, here are a few ideas to get your inspiration flowing!</p>
+    </section>
+
+    <section aria-labelledby="looks-title">
+      <div class="section-heading">
+        <div class="eyebrow">A few looks to try</div>
+        <h2>Find a look for your kind of day</h2>
+        <p>Outfit combinations picked for different moods and occasions.</p>
+      </div>
+
+      <div class="looks">
+        <article class="look-card">
+          <img class="look-image" src="../products/imgs/myntra/p1/model.png" alt="Model wearing a printed top with blue jeans and sandals" loading="lazy">
+          <div class="look-content">
+            <div class="look-number">01 · Casual & comfy</div>
+            <h3>Printed Top & Blue Jeans</h3>
+            <p>A bright printed top with relaxed blue jeans makes an easy outfit for coffee plans, shopping or a casual day out. Keep it simple with the listed sandals and earrings.</p>
+            <a class="product-link" href="https://myntr.it/MB3LpJQ" target="_blank" rel="noopener">Shop the top</a>
+            <a class="product-link" href="https://myntr.it/z5plCP5" target="_blank" rel="noopener">Shop the jeans</a>
+          </div>
+        </article>
+
+        <article class="look-card">
+          <img class="look-image" src="../products/imgs/myntra/p2/model.png" alt="Model wearing a blue lace midi dress with stud earrings and sandals" loading="lazy">
+          <div class="look-content">
+            <div class="look-number">02 · Polished & pretty</div>
+            <h3>Blue Lace Midi Dress</h3>
+            <p>This detailed blue midi is an elegant pick for a daytime celebration or dinner. The catalog pairs it with stud earrings, toe-block heels and bracelets for a coordinated finish.</p>
+            <a class="product-link" href="https://myntr.it/LjfN2aK" target="_blank" rel="noopener">Shop this dress on Myntra</a>
+          </div>
+        </article>
+
+        <article class="look-card">
+          <img class="look-image" src="../products/imgs/myntra/p5/model.png" alt="Model wearing a striped formal shirt with pleated trousers and a tote bag" loading="lazy">
+          <div class="look-content">
+            <div class="look-number">03 · Workday ready</div>
+            <h3>Formal Shirt & Pleated Trousers</h3>
+            <p>A crisp striped shirt and tailored trousers make a smart pairing for office days, presentations or meetings. Finish with the listed block heels and shopper tote.</p>
+            <a class="product-link" href="https://myntr.it/i4ys9be" target="_blank" rel="noopener">Shop the shirt</a>
+            <a class="product-link" href="https://myntr.it/rMGiZO3" target="_blank" rel="noopener">Shop the trousers</a>
+          </div>
+        </article>
+
+        <article class="look-card">
+          <img class="look-image" src="../products/imgs/myntra/p8/model.png" alt="Model wearing a printed co-ord with a bucket hat and sliders" loading="lazy">
+          <div class="look-content">
+            <div class="look-number">04 · Weekend mode</div>
+            <h3>Printed Co-ord Set</h3>
+            <p>A matching printed set keeps a weekend look relaxed and put-together. Wear it with the listed sliders, and add the bucket hat for an easy sunny-day finish.</p>
+            <a class="product-link" href="https://myntr.it/LuLqqxs" target="_blank" rel="noopener">Shop the co-ord set</a>
+            <a class="product-link" href="https://myntr.it/BXiut6p" target="_blank" rel="noopener">Shop the sliders</a>
+          </div>
+        </article>
+
+        <article class="look-card">
+          <img class="look-image" src="../products/imgs/myntra/p9/model.png" alt="Model wearing a red floral A-line dress with hoop earrings and heels" loading="lazy">
+          <div class="look-content">
+            <div class="look-number">05 · Sunny-day favorite</div>
+            <h3>Floral A-Line Dress</h3>
+            <p>This red floral A-line silhouette is an easy choice when you want a pulled-together look with minimal fuss. Add the listed hoop earrings and embellished heels for a little extra polish.</p>
+            <a class="product-link" href="https://myntr.it/2eUrk3r" target="_blank" rel="noopener">Shop this dress on Myntra</a>
+          </div>
+        </article>
+
+        <article class="look-card">
+          <img class="look-image" src="../products/imgs/myntra/p10/model.png" alt="Model wearing a floral co-ord set with embellished peep-toe shoes" loading="lazy">
+          <div class="look-content">
+            <div class="look-number">06 · Floral & fun</div>
+            <h3>Floral Co-ord Set</h3>
+            <p>A matching floral set brings a playful touch to lunch plans or a day out. Pair it with the listed embellished peep-toes and circular stud earrings.</p>
+            <a class="product-link" href="https://myntr.it/68baF90" target="_blank" rel="noopener">Shop the co-ord set</a>
+            <a class="product-link" href="https://myntr.it/pe6Pu0g" target="_blank" rel="noopener">Shop the peep-toes</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="eyebrow">Your next look is waiting</div>
+      <h2>Found your new favorite?</h2>
+      <p>Explore the TRENDSETTER collection for more handpicked outfit inspiration and styles to make your own.</p>
+      <a class="cta" href="https://shopwithstylist.netlify.app/" target="_blank" rel="noopener">Discover TRENDSETTER</a>
+    </section>
+
+    <p class="disclosure">Disclosure: TRENDSETTER may use affiliate links. If you make a purchase through an affiliate link, we may earn a commission at no additional cost to you. Products and accessories are sold separately, and availability may change.</p>
+  </main>
+
+  <footer>
+    © <span id="year"></span> TRENDSETTER · <a href="https://shopwithstylist.netlify.app/">Shopwithstylist.netlify.app</a>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
