@@ -114,6 +114,45 @@
       gap: 24px;
       margin-bottom: 54px;
     }
+    .style-guide {
+      margin: 0 0 54px;
+      padding: clamp(24px, 5vw, 48px);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: var(--paper);
+      box-shadow: 0 8px 28px rgba(66, 43, 75, .045);
+    }
+    .style-guide > h2 {
+      margin: 6px 0 10px;
+      text-align: center;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 500;
+    }
+    .style-guide-intro {
+      max-width: 700px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      text-align: center;
+    }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .guide-card {
+      padding: 20px;
+      border-radius: 16px;
+      background: #fbf8fc;
+    }
+    .guide-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+    .guide-card p {
+      margin: 0;
+      color: #5e5662;
+    }
     .look-card {
       overflow: hidden;
       border: 1px solid var(--line);
@@ -197,6 +236,7 @@
       .hero { margin-top: 20px; border-radius: 19px; }
       .intro { margin-bottom: 34px; font-size: 1rem; }
       .looks { grid-template-columns: 1fr; gap: 18px; }
+      .guide-grid { grid-template-columns: 1fr; gap: 12px; }
       .look-content { padding: 19px 20px 21px; }
     }
   </style>
@@ -292,6 +332,30 @@
             <a class="product-link" href="https://myntr.it/68baF90" target="_blank" rel="noopener">Shop the co-ord set</a>
             <a class="product-link" href="https://myntr.it/pe6Pu0g" target="_blank" rel="noopener">Shop the peep-toes</a>
           </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="style-guide" aria-labelledby="style-guide-title">
+      <div class="eyebrow" style="text-align: center;">A practical little style guide</div>
+      <h2 id="style-guide-title">Make the outfit work for your day</h2>
+      <p class="style-guide-intro">Use these combinations as starting points, then adapt them to your plans, comfort and personal style. You don’t need a new outfit for every occasion; a few thoughtful changes can give familiar pieces a different feel.</p>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>Dress for the plan—and the weather</h3>
+          <p>For a workday, start with the shirt-and-trouser pairing and check your office dress code before choosing shoes or accessories. For a casual outing, the printed top and jeans are an easy base. In warm or humid weather, check a product’s fabric details and care instructions before ordering, and choose layers you can comfortably take off.</p>
+        </article>
+        <article class="guide-card">
+          <h3>Get more wear from separates</h3>
+          <p>Try the jeans with another top already in your wardrobe, or wear the formal shirt with your own denim for a less polished look. A co-ord set gives you a ready-made matching outfit; you can also try each piece separately with simple basics you already own.</p>
+        </article>
+        <article class="guide-card">
+          <h3>Change the mood with small details</h3>
+          <p>Keep accessories simple for daytime plans, or switch to a brighter earring or dressier shoe for an evening outing. If you prefer more coverage, add a light layer that works with the outfit and the weather. Choose footwear you can comfortably walk and stand in.</p>
+        </article>
+        <article class="guide-card">
+          <h3>Check the listing before you order</h3>
+          <p>Sizes and colours can vary between brands. Compare the size chart and garment measurements with a piece you own, read the fabric and care details, and review the seller’s return policy. Product images are a guide; check the retailer listing for current details, price and availability.</p>
         </article>
       </div>
     </section>

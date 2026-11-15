@@ -76,6 +76,13 @@ h1 {
     background: #ececec;
 }
 
+.blog-link {
+    display: inline-flex;
+    align-items: center;
+    color: inherit;
+    text-decoration: none;
+}
+
 .tab-button.active {
     background: #7f5a8e;
     color: white;
