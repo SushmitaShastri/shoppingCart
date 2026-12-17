@@ -19,6 +19,10 @@ body {
     overflow-x: hidden;
 }
 /* HEADER */
+.title-row {
+    position: relative;
+}
+
 h1 {
     text-align: center;
     font-size: 54px;
@@ -76,9 +80,13 @@ h1 {
     background: #ececec;
 }
 
-.blog-link {
+.title-row .blog-link {
+    position: absolute;
+    top: 50%;
+    right: 0;
     display: inline-flex;
     align-items: center;
+    transform: translateY(-50%);
     color: inherit;
     text-decoration: none;
 }
@@ -239,7 +247,21 @@ h1 {
     }
 
     h1 {
-        font-size: 34px;
+        font-size: clamp(24px, 7vw, 34px);
+        letter-spacing: 1px;
+    }
+
+    .title-row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .title-row .blog-link {
+        position: static;
+        flex-shrink: 0;
+        transform: none;
     }
 
     .nav-bar {
